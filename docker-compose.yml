@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  rezfinder:
+    build: .
+    container_name: rezfinder-bot
+    env_file:
+      - .env
+    ports:
+      # noVNC web interface (access browser at http://localhost:6080)
+      - "6080:6080"
+      # VNC direct access (optional)
+      - "5900:5900"
+    volumes:
+      # Persist browser data
+      - browser-data:/root/.config/chromium
+    restart: unless-stopped
+    # Allow running headed browser
+    shm_size: '2gb'
+
+volumes:
+  browser-data:

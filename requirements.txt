@@ -1,0 +1,14 @@
+# Telegram Bot
+python-telegram-bot>=20.0
+
+# Anthropic API
+anthropic>=0.40.0
+
+# Browser Automation
+playwright>=1.40.0
+
+# Async support
+aiohttp>=3.9.0
+
+# Environment variables
+python-dotenv>=1.0.0
